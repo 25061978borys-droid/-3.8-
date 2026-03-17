@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest3.8 (ПКР).cpp
+     Creating library D:\ПКР (командна робота)\№3.8\№3.8\x64\Debug\UnitTest3.8 (ПКР).lib and object D:\ПКР (командна робота)\№3.8\№3.8\x64\Debug\UnitTest3.8 (ПКР).exp
+LINK : warning LNK4232: name UnitTest3.8 (ПКР).dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest3.8 (ПКР).vcxproj -> D:\ПКР (командна робота)\№3.8\№3.8\x64\Debug\UnitTest3.8 (ПКР).dll
